@@ -1,8 +1,8 @@
-d = 12345
+n= 12345
 tot = 0
 
-while d > 0 :
-    tot += d % 10
-    d //= 10
+while n > 0 :
+    tot += n % 10
+    n //= 10
 
-print(tot)  
+print(tot)
